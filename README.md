@@ -10,3 +10,14 @@ This project uses the IMDB Movie Review Sentiment Classification dataset, availa
 - Labels: 0 (Negative), 1 (Positive)
 
 The dataset is automatically downloaded when the notebook is executed. No manual dataset upload is required.
+
+## Results
+
+### Accuracy
+![Accuracy](results/accuracy.png)
+
+### Loss
+![Loss](results/loss.png)
+
+### Confusion Matrix
+![Confusion Matrix](results/confusion_matrix.png)
