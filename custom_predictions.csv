@@ -1,0 +1,4 @@
+Review,SimpleRNN,LSTM,GRU
+This movie was absolutely fantastic,Positive (0.83),Negative (0.03),Positive (0.99)
+Terrible plot and boring acting,Negative (0.50),Negative (0.01),Positive (0.94)
+It started slow but the ending was great,Positive (0.88),Negative (0.12),Positive (1.00)

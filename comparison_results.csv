@@ -1,0 +1,4 @@
+Model,Test Accuracy,Test Loss,Train Time (s),Params
+SimpleRNN,74.3,0.5284,18.07,328321
+LSTM,80.5,0.4428,36.8,353089
+GRU,79.9,0.4465,57.42,345025
