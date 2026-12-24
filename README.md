@@ -13,11 +13,9 @@ The dataset is automatically downloaded when the notebook is executed. No manual
 
 ## Results
 
-### Accuracy
-![Accuracy](results/accuracy.png)
+### Model Comparison
+![Model Comparison](results/model_comparison.png)
 
-### Loss
-![Loss](results/loss.png)
-
-### Confusion Matrix
-![Confusion Matrix](results/confusion_matrix.png)
+### Result Files
+- [Comparison Results](results/comparison_results.csv)
+- [Custom Predictions](results/custom_predictions.csv)
